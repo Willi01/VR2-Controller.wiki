@@ -21,3 +21,12 @@ screenshot 5
 
 screenshot 6
 ![](http://khb.bplaced.net/Screens-Dateien/image011.png)
+
+screenshot 7
+![](http://khb.bplaced.net/Screens-Dateien/image013.png)
+
+screenshot 8
+![](http://khb.bplaced.net/Screens-Dateien/image015.png)
+
+screenshot 9
+![](http://khb.bplaced.net/Screens-Dateien/image017.png)
